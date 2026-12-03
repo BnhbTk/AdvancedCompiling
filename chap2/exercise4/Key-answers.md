@@ -15,7 +15,35 @@ It is possible to model this problem with a graph in which a node corresponds to
 
 ```mermaid
 graph LR
-    A[Start] --> B{Condition}
-    B -->|Yes| C[Process 1]
-    B -->|No| D[Process 2]
+    u1((u1)):::uncolored --- u2((u2)):::uncolored
+    u3((u3)):::uncolored --- u4((u4)):::uncolored
+    u5((u5)):::uncolored
+
+    classDef uncolored fill:none,stroke:black
 ```
+
+This is a classical _graph coloring_ problem that can be solved with the **Welsh&Powell** algorithm.
+
+| Step |  u1  | u2 |  u3  | u4 |  u5  |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Degree  | 1 | 1 | 1 | 1 | 0 |
+| Initialization  | N/A | N/A | N/A | N/A | N/A |
+| Iteration 1 | B | N/A | B | N/A | B |
+| Iteration 1 | B | R | B | R | B |
+
+We get this colored graph:
+```mermaid
+graph LR
+    u1((u1)):::blue --- u2((u2)):::red
+    u3((u3)):::blue --- u4((u4)):::red
+    u5((u5)):::blue
+    classDef blue fill:lightblue,stroke:black
+    classDef red fill:pink,stroke:black
+```
+
+Naming color _blue_ as register `R1` and the color _red_ as register `R2`, this computation just needs two registers. The new three address code is:
+- `R1=x+z`
+- `R2=y-1`
+- `R1=R1*R2`
+- `R2=8+z`
+- `R1=R1/R2`
