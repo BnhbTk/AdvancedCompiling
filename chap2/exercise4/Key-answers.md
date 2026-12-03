@@ -29,7 +29,7 @@ This is a classical _graph coloring_ problem that can be solved with the **Welsh
 | Degree  | 1 | 1 | 1 | 1 | 0 |
 | Initialization  | N/A | N/A | N/A | N/A | N/A |
 | Iteration 1 | B | N/A | B | N/A | B |
-| Iteration 1 | B | R | B | R | B |
+| Iteration 2 | B | R | B | R | B |
 
 We get this colored graph:
 ```mermaid
