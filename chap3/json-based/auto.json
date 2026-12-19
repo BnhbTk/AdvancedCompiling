@@ -1,0 +1,39 @@
+{
+    "name": "pro_cons",
+    "states": [
+        {
+            "name": "Empty",
+            "init": true,
+            "transitions": [
+                {
+                    "with": "produce",
+                    "to": "Size1"
+                }
+            ]
+        },
+        {
+            "name": "Size1",
+            "init": false,
+            "transitions": [
+                {
+                    "with": "produce",
+                    "to": "Size2"
+                },
+                {
+                    "with": "consume",
+                    "to": "Empty"
+                }
+            ]
+        },
+        {
+            "name": "Size2",
+            "init": false,
+            "transitions": [
+                {
+                    "with": "consume",
+                    "to": "Size1"
+                }
+            ]
+        }
+    ]
+}
