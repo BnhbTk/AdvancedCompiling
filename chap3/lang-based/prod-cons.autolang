@@ -1,0 +1,13 @@
+machine pro_cons {
+    init Empty
+    Empty {
+        produce -> Size1
+    }
+    Size1 {
+        produce -> Size2
+        consume -> Empty
+    }
+    Size2 {
+        consume -> Size1
+    }
+}
