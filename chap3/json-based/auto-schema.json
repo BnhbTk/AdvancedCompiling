@@ -1,0 +1,51 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Automaton Schema",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string"
+        },
+        "states": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "init": {
+                        "type": "boolean",
+                        "default": false
+                    },
+                    "transitions": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "with": {
+                                    "type": "string"
+                                },
+                                "to": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "with",
+                                "to"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "name",
+                    "transitions"
+                ]
+            }
+        }
+    },
+    "required": [
+        "name",
+        "states"
+    ]
+}
