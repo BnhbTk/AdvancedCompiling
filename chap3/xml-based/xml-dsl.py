@@ -5,7 +5,7 @@ from automaton import *
 
 def build_automaton(file_name)->Automaton:
     # The XSD schema is used as a "grammar" to validate the structure of the "program"
-    schema = xmlschema.XMLSchema('auto.xsd')
+    schema = xmlschema.XMLSchema('dsl-schema.xsd')
     resource = xmlschema.XMLResource(file_name)
 
     schema.validate(resource)
