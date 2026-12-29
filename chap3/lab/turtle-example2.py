@@ -1,6 +1,6 @@
 # This is a first example to use turle in Python
 # You have to install the module svg_turtle to run this program
-# This example produce an svg drawing
+# This example produces an svg drawing
 
 from svg_turtle import SvgTurtle
 
