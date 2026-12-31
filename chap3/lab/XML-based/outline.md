@@ -1,4 +1,4 @@
-# An XML-based DSL for a simple turtle language
+# An XML-based DSL for a simple turtle drawing
 As a first support, we may use XML as the base of a simple language to produce Turtle figures. This consists of defining
 tags for required actions in the languages. Many designs are possible, especially when it comes to decide to use tags or attributes. As an
 example we will a mixture of both of them.
