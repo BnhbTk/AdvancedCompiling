@@ -1,0 +1,12 @@
+<?xml-model href="turl-xml.xsd"?>
+<turtle profile="screen">
+    <lower>
+        <repeat var="steps" range="100">
+            <repeat var="cl" range="blue|red|green">
+                <set color="@cl"/>
+                <forward length="@steps"/>
+                <right angle="30"/>
+            </repeat>
+        </repeat>
+    </lower>
+</turtle>
