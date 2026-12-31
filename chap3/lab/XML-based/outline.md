@@ -56,3 +56,8 @@ In order to execute program written with this DSL, we have to run the following 
 
 The AST is an OOP code (that can itself be considered as a DSL here) that can execute the program (follow the lab session ans check the
 code on this repo).
+
+## Semantic analysis
+Semantic analysis consists of verifying whether variables are declared or not. With each `repeat` command, a new variable is add to the global scope. A new variable may have the same name as an already existing variable (this is not an error). In this case, the new variable will just mask the old one until the current `repeat` command terminates.
+
+For any command trying to use a variable, we look up for this one in the global scope. For instance, the code chunk `<repeat var="a"...>...<repeat var="b"...>...<repeat var="c"...>` defines a scope with including variables `a`, `b` and `c`. If the referenced variable does not exist in the global scope, then a semantic error is raised.
