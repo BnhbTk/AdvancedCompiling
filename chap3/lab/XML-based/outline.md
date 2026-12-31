@@ -31,7 +31,7 @@ Note that including the XSD schema does not any effect on the XML file itself, b
 you will notice the processing that it is possible to check the validity of an XML file against an XSD schema, and hence, we can use this feature
 as a compiler.
 
- ~~~xml
+```xml
 <?xml-model href="turl-xml.xsd"?>
 <turtle profile="screen">
     <lower>
@@ -44,7 +44,7 @@ as a compiler.
         </repeat>
     </lower>
 </turtle>
-~~~
+```
 
 ## Processing steps
 In order to execute program written with this DSL, we have to run the following procedures:
